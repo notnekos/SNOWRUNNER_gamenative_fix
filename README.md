@@ -1,3 +1,5 @@
+# WIP, it has lot of crashes now
+
 # SnowRunner startup fix for GameNative
 
 This mod fixes snowrunner crashes when running inside gamenative, tested on samsung s25
